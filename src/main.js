@@ -600,16 +600,17 @@ const App = {
         const scopeEl = document.getElementById('kpi-scope');
         if (scopeEl) scopeEl.textContent = this._buildScopeText();
 
-        let nsTotal = 0, ssTotal = 0;
-        flows.forEach(d => {
-            if (d.flowCategory === 'north-south') nsTotal += d.netValue;
-            else if (d.flowCategory === 'south-south') ssTotal += d.netValue;
-        });
+        // Shares use all net flows in the view (like the #1 exporter/importer), not just the drawn lines,
+        // so the world-view figures are global shares and don't move with the Lines or direction filters
+        const byCat = STATE.totalByCategory || {};
+        const allTotal = STATE.totalBilateral || 0;
+        const pct = cat => allTotal > 0 && !nothingDrawn ? `${Math.round((byCat[cat] || 0) / allTotal * 100)}%` : '—';
+
         const nsPctEl = document.getElementById('kpi-ns-pct');
-        if (nsPctEl) nsPctEl.textContent = total > 0 ? `${Math.round(nsTotal / total * 100)}%` : '—';
+        if (nsPctEl) nsPctEl.textContent = pct('north-south');
 
         const ssPctEl = document.getElementById('kpi-ss-pct');
-        if (ssPctEl) ssPctEl.textContent = total > 0 ? `${Math.round(ssTotal / total * 100)}%` : '—';
+        if (ssPctEl) ssPctEl.textContent = pct('south-south');
     },
 
     _buildScopeText() {

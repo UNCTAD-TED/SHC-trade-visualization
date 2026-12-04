@@ -105,6 +105,8 @@ export const STATE = {
     nodeStats: {},
     totalBilateral: 0,
     totalBilateralCount: 0,
+    // Pre-threshold net totals per flow category ('north-south', …), same scope as totalBilateral
+    totalByCategory: {},
 
     year: 2024,
     metric: "value",

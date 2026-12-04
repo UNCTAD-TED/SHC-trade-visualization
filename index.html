@@ -278,12 +278,12 @@
                 <span class="kpi-value kpi-value-imp" id="kpi-top-imp">—</span>
             </div>
             <div class="kpi-divider kpi-share-div"></div>
-            <div class="kpi-item kpi-share" title="North → South share of the net flows drawn on the map">
+            <div class="kpi-item kpi-share" title="North → South share of all net flows in the current region or selection — not only the lines drawn (before the minimum flow size, the Lines limit and the flow-direction filters)">
                 <span class="kpi-label">N&rarr;S share</span>
                 <span class="kpi-value kpi-value-ns" id="kpi-ns-pct">—</span>
             </div>
             <div class="kpi-divider kpi-share-div"></div>
-            <div class="kpi-item kpi-share" title="South → South share of the net flows drawn on the map">
+            <div class="kpi-item kpi-share" title="South → South share of all net flows in the current region or selection — not only the lines drawn (before the minimum flow size, the Lines limit and the flow-direction filters)">
                 <span class="kpi-label">S&rarr;S share</span>
                 <span class="kpi-value kpi-value-ss" id="kpi-ss-pct">—</span>
             </div>
@@ -479,7 +479,7 @@
 
                 <section class="method-section">
                     <h3 class="method-section-title">What the map shows</h3>
-                    <p class="method-note">To avoid visual overload, the map draws only the largest net flows. The <strong>On map</strong> figure in the key-figures bar gives the total of the lines drawn and its share of all net flows in the current region or selection. The minimum flow size and the number of lines are set under <strong>Lines</strong> in the filter bar.</p>
+                    <p class="method-note">To avoid visual overload, the map draws only the largest net flows. The <strong>On map</strong> figure in the key-figures bar gives the total of the lines drawn and its share of all net flows in the current region or selection. The <strong>N&rarr;S share</strong> and <strong>S&rarr;S share</strong>, like the top net exporter and importer, are computed over all net flows in the current region or selection, not only the lines drawn. The minimum flow size and the number of lines are set under <strong>Lines</strong> in the filter bar.</p>
                     <dl class="method-dl">
                         <dt>Auto (default)</dt>
                         <dd>At most <strong>40</strong> lines, and none below a minimum: $10&thinsp;M in the world view, $1&thinsp;M for a region; with countries picked in From / To (counted together), $10&thinsp;K (1&ndash;3), $100&thinsp;K (4&ndash;10), $500&thinsp;K (11&ndash;30) or $1&thinsp;M (31 or more). If more than 40 flows clear the minimum, the 40 largest are drawn; if fewer do, fewer lines are drawn (a region may show only a few). The flow-direction filters apply afterwards, so hiding a direction also leaves fewer lines. In weight mode the same steps apply in tonnes (10&thinsp;kt, 1&thinsp;kt, 10&thinsp;t, 100&thinsp;t, 500&thinsp;t, 1&thinsp;kt).</dd>
