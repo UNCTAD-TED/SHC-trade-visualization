@@ -1231,7 +1231,7 @@ export const TradeMap = {
             <div class="lg-sec">
                 <div class="lg-title">Lines · net flows${STATE.metric === 'weight' ? ' (weight)' : ' (value)'}</div>
                 <div class="lg-flows">${flowItems}</div>
-                <div class="lg-note">North (N) = developed, South (S) = developing economies. Line width = size of the net flow.</div>
+                <div class="lg-note">North (N) = developed, South (S) = developing economies. Figures = number and total of the lines drawn. Line width = size of the net flow.</div>
             </div>
             <div class="lg-sec" title="Circle colour: net balance (exports minus imports) over all flows in the current region or selection. Circle size: total of the lines drawn for the economy.">
                 <div class="lg-title">Circles · economies</div>
